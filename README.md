@@ -5,7 +5,7 @@ One of my recent projects involved leading the development of an automated credi
 
 🎯 I value clear, concise code—often a few well-thought-out lines can say more than a thousand words.
 
-🔧 Technologies & Tools: TypeScript, Node.js, NestJS, Express, React, Next.js, REST APIs, GraphQL, MongoDB, Mongoose (ODM), PostgreSQL, Docker, AWS (EC2, S3, EventBridge), CI/CD (GitHub Actions, GitLab CI), Git, ESLint, Prettier, Jest, React Testing Library, Datadog, Amplitude, AI Tools (Cursor, ChatGPT), Microservices, Event-Driven Architecture, Agile, Scrum.
+🔧 Technologies & Tools: TypeScript, Node.js, NestJS, Express, React, Next.js, REST APIs, GraphQL, MongoDB, Mongoose (ODM), PostgreSQL, Docker, AWS (EC2, S3, EventBridge), CI/CD (GitHub Actions, GitLab CI), Git, ESLint, Prettier, Jest, React Testing Library, Datadog, Amplitude, FileMaker, AI Tools (Cursor, ChatGPT), Microservices, Event-Driven Architecture, Agile, Scrum.
 
 💡 Interested in distributed systems, Domain-Driven Design (DDD), AI-supported development, and modern architecture patterns.
 
